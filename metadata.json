@@ -1,0 +1,6 @@
+{
+  "name": "Omnius OS v1",
+  "description": "An AI Desktop Operating System for building and modifying code, functioning as an intelligent IDE and codebase manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
